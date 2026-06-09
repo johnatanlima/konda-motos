@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Konda Motos | Shineray Garanhuns</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    body {
+      background: #fff;
+      color: #222;
+      line-height: 1.6;
+    }
+
+    .hero {
+      background: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)), url('FACHADA.jpg') center/cover;
+      min-height: 90vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 20px;
+      color: white;
+    }
+
+    .hero-content {
+      max-width: 800px;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      font-weight: 800;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      margin-bottom: 30px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #d60000;
+      color: white;
+      padding: 16px 32px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 700;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #aa0000;
+      transform: scale(1.03);
+    }
+
+    .section {
+      padding: 70px 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 40px;
+      font-size: 2rem;
+      font-weight: 800;
+      color: #111;
+    }
+
+    .benefits {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .benefit-box {
+      background: #f5f5f5;
+      padding: 25px;
+      border-radius: 12px;
+      text-align: center;
+      font-weight: 900;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    }
+
+    .motos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+    }
+
+    .moto-card {
+      background: white;
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.1);
+    }
+
+    .moto-card img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+    }
+
+    .moto-content {
+      padding: 20px;
+    }
+
+    .moto-content h3 {
+      margin-bottom: 10px;
+      color: #d60000;
+    }
+
+  .price {
+  	color: #d60000;
+  	font-size: 1.4rem;
+  	font-weight: 800;
+  	margin-bottom: 10px;
+   }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+    }
+
+    .gallery img {
+      width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .cta {
+      background: #d60000;
+      color: white;
+      text-align: center;
+      padding: 70px 20px;
+    }
+
+    .cta h2 {
+      font-size: 2.2rem;
+      margin-bottom: 20px;
+    }
+
+    footer {
+      background: #111;
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    footer p {
+      margin-bottom: 10px;
+    }
+
+    @media (max-width: 768px) {
+      .hero h1 {
+        font-size: 2.2rem;
+      }
+
+      .hero p {
+        font-size: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<section class="hero">
+  <div class="hero-content">
+    <h1>Sua Moto Zero KM com Aprovação Rápida</h1>
+
+    <p>
+      Entrada a partir de R$100, parcelamento em até 48x e atendimento 100% online.
+    </p>
+
+    <a class="btn" href="https://wa.me/5587981044523" target="_blank">
+      FAZER SIMULAÇÃO NO WHATSAPP
+    </a>
+  </div>
+</section>
+
+<section class="section">
+  <h2 class="section-title">Facilidade e Aprovação Rápida</h2>
+
+  <div class="benefits">
+    <div class="benefit-box">✅ Entrada facilitada</div>
+    <div class="benefit-box">✅ Aprovação rápida</div>
+    <div class="benefit-box">✅ Até 48x para pagar</div>
+    <div class="benefit-box">✅ Atendimento 100% online</div>
+  </div>
+</section>
+
+<section class="section">
+  <h2 class="section-title">Modelos em Destaque</h2>
+
+  <div class="motos">
+
+    <div class="moto-card">
+      <img src="shi175.jpg" alt="SHI 175">
+
+      <div class="moto-content">
+        <h3>SHI 175</h3>
+	<p class="price">
+          A partir de 17.800
+        </p>
+
+        <p>
+         Entrada facilitada e parcelamento em até 48x.
+        </p>
+      </div>
+    </div>
+
+    <div class="moto-card">
+      <img src="newjet125.jpg" alt="New Jet 125">
+
+      <div class="moto-content">
+        <h3>New Jet 125</h3>
+        <p class="price">
+          A partir de 11.900
+        </p>
+	<p>Economia, praticidade e excelente custo-benefício.</p>
+      </div>
+    </div>
+
+    <div class="moto-card">
+      <img src="newjef150.jpg" alt="New Jef 150">
+
+      <div class="moto-content">
+        <h3>New JEF 150</h3>
+	<p class="price">
+          A partir de 16.900
+        </p>
+        <p>Mais desempenho e estilo para quem quer subir de nível.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="section">
+  <h2 class="section-title">Loja Física em Garanhuns</h2>
+
+  <div class="gallery">
+    <img src="loja1.jpg" alt="Konda Motos">
+    <img src="loja2.jpg" alt="Konda Motos">
+    <img src="loja3.jpg" alt="Konda Motos">
+  </div>
+</section>
+
+<section class="section">
+  <h2 class="section-title">Facilidade na Aprovação</h2>
+
+  <p style="text-align:center; max-width:800px; margin:auto;">
+    Trabalhamos com análise rápida e diferentes possibilidades de simulação para ajudar você a conquistar sua moto zero KM.
+    <br><br>
+    <strong>Consulte condições e análise de crédito.</strong>
+  </p>
+</section>
+
+<section class="cta">
+  <h2>Faça Agora Sua Simulação</h2>
+
+  <p style="margin-bottom:30px;">
+    Atendimento rápido pelo WhatsApp com equipe pronta para encontrar a melhor condição para você.
+  </p>
+
+  <a class="btn" href="https://wa.me/5587981044523" target="_blank">
+    QUERO MINHA MOTO ZERO
+  </a>
+</section>
+
+<section class="section">
+  <h2 class="section-title">Nossa Localização</h2>
+
+  <div style="border-radius: 12px; overflow: hidden; box-shadow: 0 4px 10px rgba(0,0,0,0.1);">
+    
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3941.990861317243!2d-36.493607499999996!3d-8.880440700000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x7070d04a96ce58b%3A0xf392bd1bfca49e97!2sShineray%20Konda%20Motos!5e0!3m2!1spt-BR!2sbr!4v1779971634137!5m2!1spt-BR!2sbr" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+  </div>
+</section>
+
+<footer>
+  <p><strong>kONDA MOTOS | Shineray Garanhuns | ÚNICA AUTORIZADA </strong></p>
+  <p>📍 BR-423, próximo à UPA, Garanhuns-PE</p>
+  <p>📱 (87) +55 87 8104-4523</p>
+  
+   <p> <a href="https://instagram.com/kondamotos" target="_blank">
+    		<img src="icon-insta.png" alt="Instagram" width="14"></a> @kondamotos </p>
+	
+</footer>
+
+</body>
+</html>
